@@ -42,3 +42,16 @@ terraform.rc
 # Optional: ignore plan files saved before destroying Terraform configuration
 # Uncomment the line below if you want to ignore planout files.
 # planout
+
+# Terraform saved plan files
+*.tfplan
+tfplan
+planout
+
+# Python local environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# Local environment variables
+.env
