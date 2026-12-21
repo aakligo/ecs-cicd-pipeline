@@ -21,3 +21,8 @@ variable "iam_role_name" {
   type        = string
   default     = "cicd-github-actions-role"
 }
+variable "github_oidc_subject_prefix" {
+  description = "Immutable GitHub OIDC repository subject prefix"
+  type        = string
+  default     = "repo:aakligo@135755705/ecs-cicd-pipeline@1501476957"
+}
